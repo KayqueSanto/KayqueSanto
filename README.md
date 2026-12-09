@@ -49,12 +49,3 @@
   <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="Microsoft Office">
 </p>
-
----
-
-### Minhas estatísticas
-
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=KayqueSanto&theme=dark&hide_border=false&show_icons=true" alt="Estatísticas do GitHub">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueSanto&layout=compact&theme=dark&hide_border=false" alt="Linguagens mais usadas">
-</p>
