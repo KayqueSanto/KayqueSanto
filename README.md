@@ -4,11 +4,17 @@
 
 <h1 align="center">Kayque Santos</h1>
 
-<p align="center"><strong>Desenvolvedor | Criador de sistemas para pequenos negócios</strong></p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F2C811&center=true&vCenter=true&width=500&lines=Desenvolvedor+de+sistemas;Sistemas+para+pequenos+neg%C3%B3cios;Do+agendamento+ao+painel+de+controle" alt="Desenvolvedor de sistemas" />
+</p>
 
 <p align="center">
   Crio sistemas sob medida que organizam a rotina do seu negócio — agendamentos, clientes e controle em um só lugar.<br>
   Se você tem uma barbearia, salão, loja ou qualquer pequeno negócio e quer um sistema seu, fala comigo.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=KayqueSanto&label=Visitas+ao+perfil&color=F2C811&style=flat-square" alt="Visitas ao perfil" />
 </p>
 
 ---
@@ -44,4 +50,13 @@
   <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS">
   <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" alt="Microsoft Office">
+</p>
+
+---
+
+### Minhas estatísticas
+
+<p align="center">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=KayqueSanto&theme=dark&hide_border=false&show_icons=true" alt="Estatísticas do GitHub">
+  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayqueSanto&layout=compact&theme=dark&hide_border=false" alt="Linguagens mais usadas">
 </p>
