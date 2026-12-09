@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/KayqueSanto/KayqueSanto/main/banner.png" alt="Kayque Santos — Desenvolvedor" width="100%" />
 </p>
 
-<h1 align="center">Kayque Santos</h1>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F2C811&center=true&vCenter=true&width=500&lines=Desenvolvedor+de+sistemas;Sistemas+para+pequenos+neg%C3%B3cios;Do+agendamento+ao+painel+de+controle" alt="Desenvolvedor de sistemas" />
 </p>
